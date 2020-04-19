@@ -27,7 +27,7 @@
 ## Day 3 - 4/22 (Wed)
 * Backend generating weekly recipe list using dummy price data (dietary, budget, calories) - **Marwa, Haejun, Jo**
 * User profile page - **June, Haejun**
-* Populating Price column of recipes - **Ken, Jo**
+* Populating Price column of recipes via scraping Amazon - **Ken, Jo**
 * First Push to Heroku for review
 
 ## Day 4 - 4/23 (Thurs)
