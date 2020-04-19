@@ -7,8 +7,7 @@ BACKGROUND GOES HERE
 ## 2. Recipe Generator
 * Extract recipes from an external API
 * User can see recipes upon logging in
-* Total price will be calculated based on matched items from the recipes
-* Scrape Amazon website to match total price of recipes
+* Total price will be calculated based on scraped Amazon data to matched ingredients from the recipes
 
 
 
