@@ -1,4 +1,4 @@
-Zoe is an app designed to help you control your life by controlling what you put in your body. Users will input their fitness goals, dietary restrictions, as well as their weekly food budget. With these three constraints, Zoe will randomly generate recipes and shopping list by scraping the Amazon website for the user to take it to their local WholeFoods.
+Zoe is an app designed to help you control your life by controlling what you put in your body. Users will input their fitness goals and dietary restrictions. Using these variables, Zoe will randomly generate recipes for the entire week.
 
 * Team Leader: Jo Chen
 * Backend: Ken Ting
